@@ -1,6 +1,6 @@
 # Best AI Image Generator & AI Photo Editor - Nano Banana Pro
 
-![Nano Banana Pro](https://nanobananaproai.net)
+![Nano Banana Pro](https://nanobananaproai.net/og.webp)
 
 **The most advanced AI Image Generator and AI Photo Editor platform that transforms your ideas into professional 4K images in seconds. Create custom AI-generated images with 95% character consistency using state-of-the-art artificial intelligence technology.**
 
